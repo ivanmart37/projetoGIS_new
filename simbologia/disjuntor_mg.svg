@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 100">
+  <rect x="10" y="15" width="70" height="70" fill="param(fill) #a6a6a6" stroke="param(outline) #000000" stroke-width="param(outline-width) 5" />
+  <text x="45" y="58" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#ffffff">param(text)</text>
+  <text x="83" y="58" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="param(outline) #000000">MG</text>
+</svg>

@@ -1,0 +1,108 @@
+# ==============================================================================
+# 1. AMBIENTE E DADOS PRIVADOS / CREDENCIAIS (SENSÍVEIS)
+# ==============================================================================
+.env
+.env.*
+!.env_template
+!.env.example
+*.pem
+*.key
+*.cert
+*.crt
+credentials.json
+secrets.json
+auth.json
+
+# ==============================================================================
+# 2. PYTHON E AMBIENTES VIRTUAIS
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribuição / Build
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testes e Cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ==============================================================================
+# 3. BASES DE DADOS LOCAIS, BACKUPS E DUMPS GEOGRÁFICOS
+# ==============================================================================
+# Backups de GeoPackages e dumps temporários
+*_backup_*.gpkg
+*_backup.gpkg
+*_corrupted_*.gpkg
+*_dirty.gpkg
+*_modified_*.gpkg
+*_ultimo_funcional.gpkg*
+test_output.gpkg
+scratch/*.gpkg
+
+# Arquivos SQLite / Banco Local genérico
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Backups e temporários QGIS e CAD
+*.bak
+*.bak*
+*.qgz.bak*
+*.qgs~
+*.qgz~
+*.dwg.bak
+
+# ==============================================================================
+# 4. SCRIPTS E ARQUIVOS TEMPORÁRIOS DE ANÁLISE (SCRATCH)
+# ==============================================================================
+scratch/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ==============================================================================
+# 5. IDEs E SISTEMA OPERACIONAL
+# ==============================================================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db

@@ -1,0 +1,14 @@
+streamlit
+pyautocad
+pyodbc
+rapidfuzz
+pandas
+geopandas
+sqlalchemy
+python-dotenv
+cryptography
+plotly
+folium
+pyogrio
+xlsxwriter
+openpyxl

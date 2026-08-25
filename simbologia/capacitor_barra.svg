@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <line x1="50" y1="10" x2="50" y2="40" stroke="param(outline) #000000" stroke-width="param(outline-width) 5" />
+  <line x1="20" y1="40" x2="80" y2="40" stroke="param(outline) #000000" stroke-width="param(outline-width) 5" />
+  <line x1="20" y1="60" x2="80" y2="60" stroke="param(outline) #000000" stroke-width="param(outline-width) 5" />
+  <line x1="50" y1="60" x2="50" y2="80" stroke="param(outline) #000000" stroke-width="param(outline-width) 5" />
+  <line x1="30" y1="80" x2="70" y2="80" stroke="param(outline) #000000" stroke-width="param(outline-width) 5" />
+  <line x1="40" y1="90" x2="60" y2="90" stroke="param(outline) #000000" stroke-width="param(outline-width) 5" />
+</svg>
